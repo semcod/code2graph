@@ -29,8 +29,8 @@ where = ["."]
 include = ["code2graph*"]
 
 [tool.wellmanifest]
-standard = "0.20.131"
-revision = "3926cecf965cd03a39cc992aa40bf82ae2e97a13"
+standard = "0.20.168"
+revision = "b7d2de9ad8d1e993262d99cd92d89dfede23a116"
 gate = "project/governance-check.sh"
 
 [tool.pytest.ini_options]
