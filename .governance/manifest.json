@@ -87,7 +87,8 @@
           "worktree-guard.yaml",
           ".gitattributes",
           ".github/workflows/new-project-branch-hygiene.yml",
-          "deployment.json"
+          "deployment.json",
+          "errors/**"
         ]
       },
       "infrastructure": {
